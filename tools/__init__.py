@@ -1,0 +1,1 @@
+from .web_tool import fetch_text_from_url
